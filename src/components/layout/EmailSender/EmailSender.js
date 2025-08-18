@@ -26,7 +26,7 @@ const BulkEmailSender = () => {
   }, [error, sendSuccess]);
 
   return (
-    <div className="max-w-6xl mx-auto p-6 bg-white rounded-lg shadow-lg">
+    <div className="max-w-5xl mx-auto p-6 bg-white rounded-lg shadow-lg">
       <h1 className="text-3xl font-bold text-gray-800 mb-6">Bulk Email Sender</h1>
       
       {/* Navigation Tabs */}

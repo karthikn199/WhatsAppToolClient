@@ -1,17 +1,12 @@
 import { useState } from "react";
 import {
   FiBell,
-  FiCalendar,
   FiLogOut,
   FiMenu,
   FiMessageSquare,
   FiSend,
-  FiSettings,
   FiUser,
-  FiUsers,
 } from "react-icons/fi";
-import { FaEnvelope } from "react-icons/fa";
-import { FaWhatsapp } from "react-icons/fa";
 import { Link, NavLink } from "react-router-dom";
 import { useAuth } from "../../contexts/AuthContext";
 
@@ -21,41 +16,46 @@ export default function Topbar({ user }) {
   const { logout } = useAuth();
 
   const navItems = [
+    // {
+    //   path: "/",
+    //   icon: <FiMessageSquare size={18} className="text-blue-500" />,
+    //   label: "Dashboard",
+    // },
+    // {
+    //   path: "/contacts",
+    //   icon: <FiUsers size={18} className="text-blue-500" />,
+    //   label: "Contacts",
+    // },
+    // {
+    //   path: "/campaigns",
+    //   icon: <FiCalendar size={18} className="text-blue-500" />,
+    //   label: "Campaigns",
+    // },
+    // {
+    //   path: "/WhatsAppMessenger",
+    //   icon: <FaWhatsapp size={18} className="text-green-500" />,
+    //   label: "WhatsApp",
+    // },
+
+    // {
+    //   path: "/EmailSender",
+    //   icon: <FaEnvelope size={18} className="text-blue-500" />,
+    //   label: "Email",
+    // },
+    // {
+    //   path: "/settings",
+    //   icon: <FiSettings size={18} className="text-blue-500" />,
+    //   label: "Settings",
+    // },
     {
       path: "/",
       icon: <FiMessageSquare size={18} className="text-blue-500" />,
-      label: "Dashboard",
-    },
-    {
-      path: "/contacts",
-      icon: <FiUsers size={18} className="text-blue-500" />,
-      label: "Contacts",
-    },
-    {
-      path: "/campaigns",
-      icon: <FiCalendar size={18} className="text-blue-500" />,
-      label: "Campaigns",
-    },
-     {
-  path: "/WhatsAppMessenger",
-  icon: <FaWhatsapp size={18} className="text-green-500" />,
-  label: "WhatsApp",
-},
-
-{
-  path: "/EmailSender",
-  icon: <FaEnvelope size={18} className="text-blue-500" />,
-  label: "Email",
-},
-    {
-      path: "/settings",
-      icon: <FiSettings size={18} className="text-blue-500" />,
-      label: "Settings",
+      label: "Dasboard",
     },
   ];
 
   return (
-  <header className="bg-white/80 backdrop-blur-md border-b border-gray-200/50 shadow-sm sticky top-0 z-50">
+    <header className="bg-white/80 backdrop-blur-md border-b border-gray-200/50 shadow-sm sticky top-0 z-50">
       <div className="px-4 sm:px-6">
         {/* Desktop Navigation */}
         <div className="flex items-center justify-between h-16">
